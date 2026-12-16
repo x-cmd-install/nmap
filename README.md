@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,286 · **Forks**: 3,041 · **Open issues**: 2,132 · **Contributors**: 9
+- **Stars**: 14,291 · **Forks**: 3,043 · **Open issues**: 2,134 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 374 · **Closed issues**: 1769 · **Open issues**: 363 · **Commits**: 13900
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 374 · **Closed issues**: 1772 · **Open issues**: 362 · **Commits**: 13900
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 21 | 15 | 4 | 6 |
-| last60d | 2026-10-16 | 0 | 0 | 36 | 40 | 8 | 17 |
-| 90d | 2026-09-16 | 0 | 0 | 59 | 69 | 10 | 50 |
-| last180d | 2026-06-18 | 0 | 0 | 82 | 117 | 16 | 258 |
-| 360d | 2025-12-20 | 0 | 0 | 113 | 172 | 30 | 466 |
-| last720d | 2024-12-25 | 0 | 0 | 144 | 285 | 79 | 756 |
+| 30d | 2026-11-16 | 0 | 0 | 21 | 16 | 3 | 6 |
+| last60d | 2026-10-17 | 0 | 0 | 36 | 42 | 7 | 17 |
+| 90d | 2026-09-17 | 0 | 0 | 59 | 70 | 9 | 50 |
+| last180d | 2026-06-19 | 0 | 0 | 82 | 118 | 15 | 258 |
+| 360d | 2025-12-21 | 0 | 0 | 113 | 175 | 29 | 466 |
+| last720d | 2024-12-26 | 0 | 0 | 144 | 288 | 78 | 756 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for nmap lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:41:25Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:03:10Z._
