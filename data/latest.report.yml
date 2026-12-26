@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-25T07:24:30Z
+  collectedAt: 2026-12-26T06:50:21Z
 timeline:
   created: 2012-03-09
   lastCommit: 2026-12-21
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 14365
+  star: 14373
   watcher: 469
-  fork: 3056
+  fork: 3059
   release: 0
   contributor: 9
   pullRequest: 1156
-  issue: 2137
+  issue: 2138
 language:
   C: 11077757
   Lua: 8382774
@@ -54,39 +54,39 @@ language:
 totalBytes: 30952641
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
     mergedPR: 0
-    openPR: 18
+    openPR: 17
     closedIssue: 13
-    openIssue: 3
+    openIssue: 4
     commit: 2
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 0
     mergedPR: 0
-    openPR: 33
+    openPR: 32
     closedIssue: 35
-    openIssue: 4
+    openIssue: 5
     commit: 14
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 0
     mergedPR: 0
-    openPR: 51
+    openPR: 50
     closedIssue: 64
-    openIssue: 10
+    openIssue: 11
     commit: 40
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 0
     mergedPR: 0
     openPR: 82
     closedIssue: 120
-    openIssue: 15
+    openIssue: 16
     commit: 239
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 0
     mergedPR: 0
     openPR: 115
@@ -94,11 +94,11 @@ recent:
     openIssue: 29
     commit: 466
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 0
     mergedPR: 0
     openPR: 146
-    closedIssue: 288
+    closedIssue: 287
     openIssue: 77
     commit: 759
 total:
@@ -106,11 +106,11 @@ total:
   mergedPR: 1
   openPR: 376
   closedIssue: 1774
-  openIssue: 363
+  openIssue: 364
   commit: 13903
 ---
 path: /home/runner/.x-repo/github.com/nmap/nmap
-collectedAt: 2026-12-25T07:25:34Z
+collectedAt: 2026-12-26T06:50:48Z
 loc:
   C:
     code: 175270
