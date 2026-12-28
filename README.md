@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,377 · **Forks**: 3,061 · **Open issues**: 2,139 · **Contributors**: 9
+- **Stars**: 14,384 · **Forks**: 3,065 · **Open issues**: 2,139 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -52,31 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 18 | 12 | 5 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 33 | 35 | 6 | 6 |
-| 90d | 2026-09-28 | 0 | 0 | 51 | 64 | 12 | 32 |
-| last180d | 2026-06-30 | 0 | 0 | 82 | 120 | 17 | 233 |
-| 360d | 2026-01-01 | 0 | 0 | 115 | 175 | 30 | 466 |
-| last720d | 2025-01-06 | 0 | 0 | 146 | 286 | 78 | 763 |
-
-## Distribution status
-
-Reported by **340** distros on [repology.org](https://repology.org/project/nmap). **58** are ✅ on the latest upstream release, **210** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `7.993` | ✅ latest |
-| Debian 14 | `7.993` | ✅ latest |
-| Debian 13 | `7.95` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.98` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `7.94+git20230807.3be01efb1` | ⚠️ outdated |
-| Arch | `7.993` | ✅ latest |
-| Homebrew | `7.993` | ✅ latest |
-| Fedora rawhide | `7.92` | ⚠️ outdated |
-| Nix unstable | `7.993` | ✅ latest |
-| Void | `7.99` | ⚠️ outdated |
-| Alpine edge | `7.992` | ⚠️ outdated |
-| openSUSE Tumbleweed | `7.98` | ⚠️ outdated |
+| 30d | 2026-11-28 | 0 | 0 | 17 | 10 | 5 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 31 | 34 | 6 | 6 |
+| 90d | 2026-09-29 | 0 | 0 | 51 | 63 | 12 | 32 |
+| last180d | 2026-07-01 | 0 | 0 | 82 | 120 | 17 | 233 |
+| 360d | 2026-01-02 | 0 | 0 | 115 | 174 | 30 | 466 |
+| last720d | 2025-01-07 | 0 | 0 | 146 | 286 | 78 | 759 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for nmap lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:39:52Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:59Z._

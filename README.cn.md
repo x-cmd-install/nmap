@@ -42,7 +42,7 @@ x install nmap
 
 ## 流行度
 
-- **Star**: 14,377 · **Fork**: 3,061 · **开放 issue**: 2,139 · **贡献者**: 9
+- **Star**: 14,384 · **Fork**: 3,065 · **开放 issue**: 2,139 · **贡献者**: 9
 
 ## 累计统计
 
@@ -52,31 +52,12 @@ x install nmap
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 18 | 12 | 5 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 33 | 35 | 6 | 6 |
-| 90d | 2026-09-28 | 0 | 0 | 51 | 64 | 12 | 32 |
-| last180d | 2026-06-30 | 0 | 0 | 82 | 120 | 17 | 233 |
-| 360d | 2026-01-01 | 0 | 0 | 115 | 175 | 30 | 466 |
-| last720d | 2025-01-06 | 0 | 0 | 146 | 286 | 78 | 763 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/nmap) 上共有 **340** 个发行版报告此项目。**58** 个 ✅ 已是最新上游版本，**210** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `7.993` | ✅ latest |
-| Debian 14 | `7.993` | ✅ latest |
-| Debian 13 | `7.95` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.98` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `7.94+git20230807.3be01efb1` | ⚠️ outdated |
-| Arch | `7.993` | ✅ latest |
-| Homebrew | `7.993` | ✅ latest |
-| Fedora rawhide | `7.92` | ⚠️ outdated |
-| Nix unstable | `7.993` | ✅ latest |
-| Void | `7.99` | ⚠️ outdated |
-| Alpine edge | `7.992` | ⚠️ outdated |
-| openSUSE Tumbleweed | `7.98` | ⚠️ outdated |
+| 30d | 2026-11-28 | 0 | 0 | 17 | 10 | 5 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 31 | 34 | 6 | 6 |
+| 90d | 2026-09-29 | 0 | 0 | 51 | 63 | 12 | 32 |
+| last180d | 2026-07-01 | 0 | 0 | 82 | 120 | 17 | 233 |
+| 360d | 2026-01-02 | 0 | 0 | 115 | 174 | 30 | 466 |
+| last720d | 2025-01-07 | 0 | 0 | 146 | 286 | 78 | 759 |
 
 ## 改进这些数据
 
@@ -87,4 +68,4 @@ nmap 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:39:53Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:40:02Z._
