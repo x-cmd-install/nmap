@@ -30,9 +30,9 @@ x install nmap
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -42,22 +42,22 @@ x install nmap
 
 ## 流行度
 
-- **Star**: 14,410 · **Fork**: 3,072 · **开放 issue**: 2,140 · **贡献者**: 9
+- **Star**: 14,414 · **Fork**: 3,073 · **开放 issue**: 2,141 · **贡献者**: 9
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 377 · **已关闭 issue**: 1774 · **开放 issue**: 366 · **提交数**: 13907
+- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 378 · **已关闭 issue**: 1774 · **开放 issue**: 367 · **提交数**: 13907
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 17 | 10 | 6 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 31 | 32 | 7 | 6 |
-| 90d | 2026-10-02 | 0 | 0 | 52 | 60 | 13 | 32 |
-| last180d | 2026-07-04 | 0 | 0 | 82 | 120 | 18 | 233 |
-| 360d | 2026-01-05 | 0 | 0 | 116 | 173 | 31 | 466 |
-| last720d | 2025-01-10 | 0 | 0 | 146 | 286 | 78 | 759 |
+| 30d | 2026-12-02 | 0 | 0 | 17 | 9 | 7 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 30 | 31 | 8 | 6 |
+| 90d | 2026-10-03 | 0 | 0 | 53 | 59 | 14 | 32 |
+| last180d | 2026-07-05 | 0 | 0 | 83 | 119 | 19 | 233 |
+| 360d | 2026-01-06 | 0 | 0 | 117 | 173 | 31 | 466 |
+| last720d | 2025-01-11 | 0 | 0 | 147 | 286 | 79 | 759 |
 
 ## 改进这些数据
 
@@ -68,4 +68,4 @@ nmap 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:29:04Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:42:24Z._
